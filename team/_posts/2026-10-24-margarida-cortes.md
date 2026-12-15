@@ -2,7 +2,7 @@
 layout: member
 title: Margarida Cortes
 position: MSc student
-image: /images/team/team.jpg
+image: /images/team/margarida-cortes.jpg
 alumni: false
 ---
 
