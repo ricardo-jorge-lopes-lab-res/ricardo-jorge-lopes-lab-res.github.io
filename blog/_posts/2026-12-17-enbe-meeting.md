@@ -5,7 +5,7 @@ author: Ricardo Jorge Lopes
 date: 2026-12-17
 ---
 
-It was an honor to organize the [XXII ENBE](https://apbe.pt/p/enbe-xxii-info), the 	International Meeting of the Portuguese Association for Evolutionary Biology along with the organising committee, the staff from the museum and also the volunteers that helped on the backstage to make this meeting memorable.
+It was an honor to organize the [XXII ENBE](https://apbe.pt/p/enbe-xxii-info), the International Meeting of the Portuguese Association for Evolutionary Biology along with the organising committee, the staff from the museum and also the volunteers that helped on the backstage to make this meeting memorable.
 
 The ENBE has been for 22 years the annual meeting of the Portuguese Association for Evolutionary Biology (APBE), organised with universities and research centres across Portugal. This year, the XXII ENBE was hosted by our team, at the National Museum of Natural History and Science (MUHNAC), and the Centre for Ecology, Evolution and Environmental Changes (CE3C), Faculty of Sciences, University of Lisbon.
 
@@ -38,7 +38,7 @@ We also opened MUHNAC doors to the public once again for a conversation about a 
 <br>
 ![](/images/blog/2026-12-17-enbe-09.jpg)
 <br>
-**One of the highlights, the round table at the end of the first day.**
+**One of the highlights, the round table at the end of the first day, where it was discussed how can schools promote an understanding of evolution.**
 <br>
 ![](/images/blog/2026-12-17-enbe-10.jpg)
 <br>
@@ -50,7 +50,7 @@ We also opened MUHNAC doors to the public once again for a conversation about a 
 <br>
 ![](/images/blog/2026-12-17-enbe-13.jpg)
 <br>
-**Cofee breaks and poster sessions also were very productive.**
+**Coffee breaks and poster sessions were also very productive.**
 <br>
 ![](/images/blog/2026-12-17-enbe-14.jpg)
 <br>
@@ -58,7 +58,7 @@ We also opened MUHNAC doors to the public once again for a conversation about a 
 <br>
 ![](/images/blog/2026-12-17-enbe-15.jpg)
 <br>
-**And many thanks to or sponsors, Stab Vida and Alfagene.**
+**And many thanks to our sponsors, [Stab Vida](https://www.stabvida.com) and [Alfagene](https://www.alfagene.pt).**
 <br>
 ![](/images/blog/2026-12-17-enbe-16.jpg)
 <br>
